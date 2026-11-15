@@ -2,6 +2,8 @@
 
 A pre-commit hook that checks every Zambo receipt link in the files you are about to commit. If any receipt does not verify, the commit stops.
 
+Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1 is the defining standard.
+
 A Zambo receipt proves the saved result of an AI job was not changed after the fact. This hook keeps unverified receipt links out of your history: docs, reports, and pull requests only carry receipts that check out.
 
 ## Add it to your repo
