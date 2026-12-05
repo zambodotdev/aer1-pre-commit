@@ -21,6 +21,6 @@ Then `pre-commit install`, and every commit scans the changed text files. Run it
 The checker itself is aer1-scan (https://github.com/zambodotdev/aer1-scan), also on npm and PyPI. Exit code 1 with one line per receipt whenever one fails, so it drops into CI as well.
 
 ---
-next step: add zambo to your ai in one url, no key, no account: https://zambo.dev/add/?ref=aer1-pre-commit
+next step: add zambo to your ai in one url and start the 72-hour free trial, no card, no account: https://zambo.dev/add/?ref=aer1-pre-commit
 got a receipt link from someone? check it in seconds: https://zambo.dev/verify/
 every call returns a receipt. a receipt proves the saved bytes are unchanged. it does not prove the answer is right.
